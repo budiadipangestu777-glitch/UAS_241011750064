@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="LaporanKendaraan" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" whenNoDataType="AllSectionsNoDetail">
+ <queryString><![CDATA[SELECT * FROM tb_kendaraan ORDER BY kode_kendaraan]]></queryString>
+ <field name="kode_kendaraan" class="java.lang.String"/>
+ <field name="nama_kendaraan" class="java.lang.String"/>
+ <field name="nomor_polisi" class="java.lang.String"/>
+ <field name="jenis_kendaraan" class="java.lang.String"/>
+ <field name="tanggal_masuk" class="java.sql.Date"/>
+ <field name="transmisi" class="java.lang.String"/>
+ <field name="status" class="java.lang.String"/>
+ <field name="keterangan" class="java.lang.String"/>
+ <title>
+  <band height="84">
+   <textField isBlankWhenNull="true">
+    <reportElement x="0" y="0" width="802" height="32" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="18" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["LAPORAN DATA ARMADA KENDARAAN RENTAL"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="0" y="32" width="802" height="22" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="13" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Rental Armada"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="0" y="54" width="540" height="22" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA["Budi Adi Pangestu   |   NIM 241011750064"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="540" y="54" width="262" height="22" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA["Tanggal cetak  " + new java.text.SimpleDateFormat("dd/MM/yyyy").format(new java.util.Date())]]></textFieldExpression>
+   </textField>
+  </band>
+ </title>
+ <columnHeader>
+  <band height="27">
+   <textField isBlankWhenNull="true">
+    <reportElement x="0" y="0" width="85" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Kode Kendaraan"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="85" y="0" width="139" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Nama Kendaraan"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="224" y="0" width="98" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Nomor Polisi"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="322" y="0" width="87" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Jenis Kendaraan"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="409" y="0" width="85" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Tanggal Masuk"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="494" y="0" width="68" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Transmisi"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="562" y="0" width="78" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Status"]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true">
+    <reportElement x="640" y="0" width="162" height="27" mode="Opaque" backcolor="#17365D" forecolor="#FFFFFF"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Keterangan"]]></textFieldExpression>
+   </textField>
+  </band>
+ </columnHeader>
+ <detail>
+  <band height="26">
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="0" y="0" width="85" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[$F{kode_kendaraan}]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="85" y="0" width="139" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[$F{nama_kendaraan}]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="224" y="0" width="98" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[$F{nomor_polisi}]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="322" y="0" width="87" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[$F{jenis_kendaraan}]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="409" y="0" width="85" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[new java.text.SimpleDateFormat("dd/MM/yyyy").format($F{tanggal_masuk})]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="494" y="0" width="68" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[$F{transmisi}]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="562" y="0" width="78" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[$F{status}]]></textFieldExpression>
+   </textField>
+   <textField isBlankWhenNull="true" textAdjust="StretchHeight">
+    <reportElement x="640" y="0" width="162" height="26" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA[$F{keterangan}]]></textFieldExpression>
+   </textField>
+  </band>
+ </detail>
+ <pageFooter>
+  <band height="22">
+   <textField isBlankWhenNull="true">
+    <reportElement x="682" y="0" width="120" height="22" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="10" isBold="false"/></textElement>
+    <textFieldExpression><![CDATA["Halaman " + $V{PAGE_NUMBER}]]></textFieldExpression>
+   </textField>
+  </band>
+ </pageFooter>
+ <summary>
+  <band height="30">
+   <textField isBlankWhenNull="true">
+    <reportElement x="0" y="0" width="802" height="30" forecolor="#17365D"/>
+    <box leftPadding="4" rightPadding="3"><bottomPen lineWidth="0.4" lineColor="#CBD5E1"/></box>
+    <textElement verticalAlignment="Middle"><font size="12" isBold="true"/></textElement>
+    <textFieldExpression><![CDATA["Total kendaraan  " + $V{REPORT_COUNT}]]></textFieldExpression>
+   </textField>
+  </band>
+ </summary>
+</jasperReport>
